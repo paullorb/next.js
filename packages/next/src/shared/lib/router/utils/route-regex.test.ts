@@ -109,6 +109,24 @@ describe('getNamedRouteRegex', () => {
     expect(regex.re.test('/photos/1/2/3')).toBe(true)
     expect(regex.re.test('/photos')).toBe(true)
   })
+
+  it('should not match `.rsc` or `.prefetch.rsc` or `.action` suffixes in the capture group', async () => {
+    const regex = getNamedRouteRegex('/[[...kind]]', true)
+    expect(regex.routeKeys).toEqual({
+      nxtPkind: 'nxtPkind',
+    })
+
+    expect(regex.groups['kind']).toEqual({
+      pos: 1,
+      repeat: true,
+      optional: true,
+    })
+
+    let namedRegexp = new RegExp(regex.namedRegex)
+
+    const match = '/index.rsc'.match(namedRegexp)
+    expect(match?.groups?.['nxtPkind']).toBe('index')
+  })
 })
 
 describe('parseParameter', () => {
