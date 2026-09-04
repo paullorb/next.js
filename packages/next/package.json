@@ -98,7 +98,7 @@
     "busboy": "1.6.0",
     "caniuse-lite": "^1.0.30001579",
     "graceful-fs": "^4.2.11",
-    "postcss": "8.4.31",
+    "postcss": "8.5.23",
     "styled-jsx": "5.1.3"
   },
   "peerDependencies": {
@@ -217,7 +217,7 @@
     "babel-plugin-transform-define": "2.0.0",
     "babel-plugin-transform-react-remove-prop-types": "0.4.24",
     "browserify-zlib": "0.2.0",
-    "browserslist": "4.22.2",
+    "browserslist": "4.28.7",
     "buffer": "5.6.0",
     "bytes": "3.1.1",
     "ci-info": "watson/ci-info#f43f6a1cefff47fb361c88cf4b943fdbcaafe540",
@@ -264,7 +264,7 @@
     "lru-cache": "5.1.1",
     "mini-css-extract-plugin": "2.4.4",
     "msw": "1.3.0",
-    "nanoid": "3.1.32",
+    "nanoid": "3.3.18",
     "native-url": "0.3.4",
     "neo-async": "2.6.1",
     "node-html-parser": "5.3.3",
